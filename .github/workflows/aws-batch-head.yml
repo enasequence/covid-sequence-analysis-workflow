@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - master
+permissions:
+  contents: read
 env:
   IMG_TAG: "1.0"
 jobs:
